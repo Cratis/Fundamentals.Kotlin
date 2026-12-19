@@ -10,7 +10,7 @@ Cratis Fundamentals provides typed domain values for Kotlin and Java application
 
 ## Add the dependencies
 
-Use JDK 17 or later. Repository builds use Kotlin 2.4.21 and Jackson 3.2.4 (`tools.jackson.*`); compatibility with other Kotlin compiler versions is not established here. In your Gradle Kotlin build file, replace `<released-version>` with a published release version:
+Use JDK 17 or later. Repository builds use Kotlin 2.5.0 and Jackson 3.3.1 (`tools.jackson.*`); compatibility with other Kotlin compiler versions is not established here. In your Gradle Kotlin build file, replace `<released-version>` with a published release version:
 
 ```kotlin
 repositories { mavenCentral() }
